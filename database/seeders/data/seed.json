@@ -1,0 +1,203 @@
+{
+  "pages": [
+    {
+      "slug": "about-us",
+      "menu": "about",
+      "title": "এক নজরে",
+      "title_en": "At a Glance",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 1,
+      "is_published": 1
+    },
+    {
+      "slug": "recognition",
+      "menu": "about",
+      "title": "পাঠদানের অনুমতি ও স্বীকৃতি",
+      "title_en": "Affiliation & Recognition",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 2,
+      "is_published": 1
+    },
+    {
+      "slug": "mpo-info",
+      "menu": "about",
+      "title": "এমপিও সংক্রান্ত তথ্য",
+      "title_en": "MPO Information",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 3,
+      "is_published": 1
+    },
+    {
+      "slug": "approved-sections",
+      "menu": "about",
+      "title": "অনুমোদিত শাখা ও আসন সংখ্যা",
+      "title_en": "Approved Sections & Seats",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 4,
+      "is_published": 1
+    },
+    {
+      "slug": "chairman-message",
+      "menu": "about",
+      "title": "পরিচালনা কমিটির সভাপতির বাণী",
+      "title_en": "Message from the Chairman",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 5,
+      "is_published": 1
+    },
+    {
+      "slug": "principal-message",
+      "menu": "about",
+      "title": "অধ্যক্ষের বাণী",
+      "title_en": "Message from the Principal",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 6,
+      "is_published": 1
+    },
+    {
+      "slug": "class-routine",
+      "menu": "institution",
+      "title": "ক্লাস রুটিন",
+      "title_en": "Class Routine",
+      "body": null,
+      "is_file": 1,
+      "sort_order": 1,
+      "is_published": 1
+    },
+    {
+      "slug": "syllabus",
+      "menu": "institution",
+      "title": "পাঠ্যসূচি",
+      "title_en": "Syllabus",
+      "body": null,
+      "is_file": 1,
+      "sort_order": 2,
+      "is_published": 1
+    },
+    {
+      "slug": "academic-calendar",
+      "menu": "institution",
+      "title": "শিক্ষা বর্ষপঞ্জি",
+      "title_en": "Academic Calendar",
+      "body": null,
+      "is_file": 1,
+      "sort_order": 3,
+      "is_published": 1
+    },
+    {
+      "slug": "admission-info",
+      "menu": "admission",
+      "title": "ভর্তি তথ্য",
+      "title_en": "Admission Information",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 1,
+      "is_published": 1
+    },
+    {
+      "slug": "scholarship",
+      "menu": "admission",
+      "title": "বৃত্তি সংক্রান্ত তথ্য",
+      "title_en": "Scholarship",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 2,
+      "is_published": 1
+    },
+    {
+      "slug": "discipline",
+      "menu": "admission",
+      "title": "নিয়মানুবর্তিতা",
+      "title_en": "Discipline",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 3,
+      "is_published": 1
+    },
+    {
+      "slug": "uniform",
+      "menu": "admission",
+      "title": "পোশাক সংক্রান্ত তথ্য",
+      "title_en": "Dress Code",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 4,
+      "is_published": 1
+    },
+    {
+      "slug": "sports",
+      "menu": "facilities",
+      "title": "খেলাধুলা",
+      "title_en": "Sports",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 1,
+      "is_published": 1
+    },
+    {
+      "slug": "computer-lab",
+      "menu": "facilities",
+      "title": "কম্পিউটার ল্যাব",
+      "title_en": "Computer Lab",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 2,
+      "is_published": 1
+    },
+    {
+      "slug": "science-lab",
+      "menu": "facilities",
+      "title": "বিজ্ঞান ল্যাব",
+      "title_en": "Science Lab",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 3,
+      "is_published": 1
+    },
+    {
+      "slug": "library",
+      "menu": "facilities",
+      "title": "গ্রন্থাগার",
+      "title_en": "Library",
+      "body": "<p>এই তথ্যটি শীঘ্রই হালনাগাদ করা হবে। অ্যাডমিন প্যানেলের “তথ্য পাতা” থেকে এই লেখা সম্পাদনা করুন।</p>",
+      "is_file": 0,
+      "sort_order": 4,
+      "is_published": 1
+    }
+  ],
+  "members": [
+    {
+      "category": "committee",
+      "name": "চেয়ারম্যানের নাম",
+      "designation": "সভাপতি, পরিচালনা কমিটি",
+      "subject": null,
+      "rank": 1
+    },
+    {
+      "category": "teacher",
+      "name": "অধ্যক্ষের নাম",
+      "designation": "অধ্যক্ষ",
+      "subject": null,
+      "rank": 1
+    }
+  ],
+  "notices": [
+    {
+      "title": "ওয়েবসাইট চালু হয়েছে (নমুনা নোটিশ)",
+      "body": "কলেজের নতুন ওয়েবসাইট চালু হয়েছে। এই নমুনা নোটিশটি অ্যাডমিন প্যানেল থেকে মুছে ফেলুন বা সম্পাদনা করুন।",
+      "notice_date": "2026-12-17"
+    }
+  ],
+  "academic_years": [
+    "2024-2025",
+    "2025-2026",
+    "2026-2027",
+    "2027-2028"
+  ]
+}

@@ -1,0 +1,49 @@
+<group name="laravel,emama_college,">
+  <rule id="100500" level="8">
+    <decoded_as>json</decoded_as>
+    <match>auth.login.failed</match>
+    <description>Emama College: failed administrator login</description>
+  </rule>
+
+  <rule id="100501" level="3">
+    <decoded_as>json</decoded_as>
+    <match>auth.login.succeeded</match>
+    <description>Emama College: administrator login succeeded</description>
+  </rule>
+
+  <rule id="100502" level="8">
+    <decoded_as>json</decoded_as>
+    <match>security.rate_limited</match>
+    <description>Emama College: request rate limit reached</description>
+  </rule>
+
+  <rule id="100503" level="8">
+    <decoded_as>json</decoded_as>
+    <match>admin.resource.created</match>
+    <description>Emama College: admin created a managed record</description>
+  </rule>
+
+  <rule id="100504" level="8">
+    <decoded_as>json</decoded_as>
+    <match>admin.resource.updated</match>
+    <description>Emama College: admin updated a managed record</description>
+  </rule>
+
+  <rule id="100505" level="10">
+    <decoded_as>json</decoded_as>
+    <match>admin.resource.deleted</match>
+    <description>Emama College: admin deleted a managed record</description>
+  </rule>
+
+  <rule id="100506" level="5">
+    <decoded_as>json</decoded_as>
+    <match>ai.request.failed</match>
+    <description>Emama College: AI provider request failed</description>
+  </rule>
+
+  <rule id="100507" level="8">
+    <decoded_as>json</decoded_as>
+    <match>ai.notice_generation.failed</match>
+    <description>Emama College: admin AI notice generation failed</description>
+  </rule>
+</group>

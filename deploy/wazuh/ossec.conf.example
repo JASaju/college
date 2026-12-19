@@ -1,0 +1,12 @@
+<!-- Add one localfile entry to the Wazuh agent configuration. Replace the path for this host. -->
+<localfile>
+  <location>/srv/emama-college/storage/logs/security-*.log</location>
+  <log_format>json</log_format>
+</localfile>
+
+<!-- Windows/Laragon example:
+<localfile>
+  <location>I:\laragon\www\emama-college\storage\logs\security-*.log</location>
+  <log_format>json</log_format>
+</localfile>
+-->
