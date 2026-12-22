@@ -15,7 +15,7 @@ Bangla-first public site + admin panel + AI assistant.
 Use Node.js 22.18.x, 24.11+, or 26+ for the frontend toolchain.
 
 ```bash
-composer install            # also installs laravel/ai
+composer install         composer update  # also installs laravel/ai
 php artisan key:generate
 ```
 Copy `.env.example` to `.env` (PowerShell: `Copy-Item .env.example .env`), then set the database values.
