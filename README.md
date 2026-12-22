@@ -28,6 +28,7 @@ php artisan migrate --seed
 php artisan storage:link    # makes uploaded files public
 php artisan serve
 ```
+DB::table('users')->insert([ 'name' => 'Admin', 'email' => 'esaju.cse@gmail.com', 'email_verified_at' => now(), 'password' => Hash::make('12345678'), 'role' => 'admin', 'created_at' => now(), 'updated_at' => now(), ]);
 
 ### Image and PDF uploads
 
@@ -62,15 +63,7 @@ Code map: `app/Ai/Agents/*`, `app/Ai/Tools/*`, `app/Ai/AiConfig.php`,
 * Logo → put `public/logo.png`.
 * Seeded pages contain placeholder text; edit them in **Admin → তথ্য পাতা**.
 * Seeded “চেয়ারম্যানের নাম” / “অধ্যক্ষের নাম” members are placeholders — edit them.
-DB::table('users')->insert([
-    'name' => 'Admin',
-    'email' => 'esaju.cse@gmail.com',
-    'email_verified_at' => now(),
-    'password' => Hash::make('12345678'),
-    'role' => 'admin',
-    'created_at' => now(),
-    'updated_at' => now(),
-]);
+
 ## Notes
 * Chat history is stored per visitor session, capped at 20 messages, and scheduled for deletion after 30 days by default. Visitors can clear a thread; deploy Laravel's scheduler to enforce retention when nobody is chatting.
 * Rich text is sanitized with an element/attribute allowlist. Only trusted staff should get accounts.
