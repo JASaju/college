@@ -28,7 +28,7 @@ php artisan migrate --seed
 php artisan storage:link    # makes uploaded files public
 php artisan serve
 ```
-php artisan tinker
+php artisan tinker  # make your password delete previous
 DB::table('users')->insert([ 'name' => 'Admin', 'email' => 'esaju.cse@gmail.com', 'email_verified_at' => now(), 'password' => Hash::make('12345678'), 'role' => 'admin', 'created_at' => now(), 'updated_at' => now(), ]);
 
 ### Image and PDF uploads
