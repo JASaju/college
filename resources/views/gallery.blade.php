@@ -13,7 +13,7 @@
         <div class="gal">
             @foreach($pictures as $p)
                 <button type="button" class="shot reveal" data-lb="{{ $p->url() }}" data-cap="{{ $p->title }}">
-                    <img src="{{ $p->url }}" alt="{{ $p->title }}" loading="lazy">
+                    <img src="{{ asset('storage/' . ltrim($p->image_path, '/')) }}" alt="{{ $p->title }}" loading="lazy">
                     <span class="cap">{{ $p->title }}</span>
                 </button>
             @endforeach
