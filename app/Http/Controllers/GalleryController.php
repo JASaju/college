@@ -8,6 +8,6 @@ class GalleryController extends Controller
 {
     public function index()
     {
-        return view('gallery', ['pictures' => Picture::latest()->paginate(24)]);
+        return view('gallery', ['pictures' => Picture::latest()->paginate(30)]);
     }
 }
