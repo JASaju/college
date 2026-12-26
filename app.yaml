@@ -1,7 +1,11 @@
 kind: wasmer.io/App.v0
-owner: your-username
-name: your-college-app-name
+owner: College
+name: emamaedu
 package: .
+
+env:
+  SECURITY_HSTS_ENABLED: "true"
+  TRUSTED_PROXIES: "REMOTE_ADDR"
 
 volumes:
   - name: uploads
