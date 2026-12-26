@@ -42,7 +42,7 @@ return [
             'driver' => 'local',
             'root' => storage_path('app/public'),
             // Relative URL: works on any host (localhost:8000, emama-college.test, real domain)
-            'url' => '/storage',
+            'url' => '/index.php/storage',
             'visibility' => 'public',
             'throw' => false,
             'report' => false,
