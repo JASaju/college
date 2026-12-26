@@ -2,14 +2,17 @@
 <html lang="bn">
 <head>
     <meta charset="utf-8">
+    @if(request()->is('login', 'admin', 'admin/*'))
+        <meta name="robots" content="noindex, nofollow">
+    @endif
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', config('college.name_bn')) | {{ config('college.name_en') }}</title>
-    <meta name="description" content="@yield('meta_description', config('college.name_bn').' - '.config('college.name_en').' - '.config('college.domain'))">
+    <meta name="description" content="@yield('meta_description', html_entity_decode(trim($__env->yieldContent('title', config('college.name_bn'))), ENT_QUOTES).' — '.config('college.name_bn').', '.config('college.name_en'))">
     <link rel="canonical" href="@yield('canonical_url', rtrim(config('app.url'), '/').request()->getPathInfo())">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ config('college.name_en') }}">
     <meta property="og:title" content="@yield('title', config('college.name_bn')) | {{ config('college.name_en') }}">
-    <meta property="og:description" content="@yield('meta_description', config('college.name_bn').' - '.config('college.name_en').' - '.config('college.domain'))">
+    <meta property="og:description" content="@yield('meta_description', html_entity_decode(trim($__env->yieldContent('title', config('college.name_bn'))), ENT_QUOTES).' — '.config('college.name_bn').', '.config('college.name_en'))">
     <meta property="og:url" content="@yield('canonical_url', rtrim(config('app.url'), '/').request()->getPathInfo())">
     <meta name="twitter:card" content="summary">
     <meta name="theme-color" content="#0f4d3b">
