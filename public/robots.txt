@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /login
+Disallow: /chat
+
+Sitemap: https://emamaedu.wasmer.app/sitemap.xml
