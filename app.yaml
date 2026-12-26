@@ -1,0 +1,8 @@
+kind: wasmer.io/App.v0
+owner: your-username
+name: your-college-app-name
+package: .
+
+volumes:
+  - name: uploads
+    mount: /app/storage/app/public
